@@ -17,11 +17,6 @@ public class BillController {
     public Bill generateBill(@RequestBody Bill bill) {
         return billService.generateBill(bill);
     }
-
-//    @GetMapping("")
-//    public List<Bill> getBillByPatientId(@PathVariable Long patientId) {
-//        return billService.getBillByPatientId(patientId);
-//    }
     @GetMapping
     public List<Bill> getAllBills(){
         return billService.getAllBills();

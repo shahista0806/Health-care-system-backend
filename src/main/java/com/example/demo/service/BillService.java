@@ -5,6 +5,7 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 import com.example.demo.model.Bill;
 import com.example.demo.model.Appointment;
+import com.example.demo.model.Patient;
 import java.util.*;
 
 @Service
@@ -27,10 +28,6 @@ public class BillService {
         return bRepo.findAll();
     }
 
-//    public Bill getBillById(Long billId) {
-//        return bRepo.findById(billId)
-//                .orElseThrow();
-//    }
 
     public Bill updateBill(Long billId, Bill bill) {
         Bill bb = bRepo.findById(billId).orElseThrow();
